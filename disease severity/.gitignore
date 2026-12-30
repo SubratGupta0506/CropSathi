@@ -1,0 +1,11 @@
+# Python environment and cache files
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Original image datasets - not included in Git
+dataset/classification/
+dataset/segmented/
+dataset/leaf_masks/
